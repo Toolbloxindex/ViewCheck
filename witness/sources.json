@@ -1,0 +1,73 @@
+{
+  "angles": [
+    0.0,
+    45.0,
+    90.0,
+    135.0,
+    22.5
+  ],
+  "models": [
+    "neural",
+    "conventional"
+  ],
+  "parts": [
+    "01a",
+    "01c",
+    "02a",
+    "02c",
+    "03a",
+    "03c",
+    "04a",
+    "04c",
+    "05a",
+    "05c",
+    "06a",
+    "06c",
+    "07a",
+    "07c"
+  ],
+  "program": {
+    "ALLOCATION.md": "b8374a5096148b5f2c8c5200774cdc91c6708e4aef2bb4ee71038a7c1597f2aa",
+    "acquire.py": "d29fa53c48957e9027d03f4f3f703c11f7a37d6d3b7a55f5a12606a1f418f9fe",
+    "allocation.json": "4713c34cb2ff6c68dfe89f3b93cfd8303d6d865c12e5d6f6f0c310e3b8ed8a03",
+    "bench.py": "3618303a057607af1abe800ce3ae611480d4976d5788f980b4ed027ef9eaa8d6",
+    "bounds/check.py": "d50a2b7fb120c2312164a1b572934507b2ad2a51529943bc5ce73cbca3353225",
+    "bounds/optical_b.py": "ce7c93aa07937d25f9195d1cffb298ff26ac727f4747b56391f42ee79ae1096d",
+    "bounds/source_data.py": "4f7369ba1174395627e712d0861cf8a51f514b48b98be37da60227b39cf9fa4e",
+    "discs.py": "c9a25adc6f060b8eb9e34c434e8a08e8b155ca499a1dbfb92adb456fe2f0cb46",
+    "fit_six.py": "058c75f0b65acfb165f70927310931c53f1fd50d11f32b55c215586d6f1384f5",
+    "gain.py": "3e00cb43f9745dbfd16140191fef875a85911cc94539da69c917596fc4831de8",
+    "geometry.py": "23c2e52634f9920a7d5b7a8f2d340c177b97f86ef3a0ce0cb92237468f1768e6",
+    "learned.py": "2dceee1fbb8d9ea0e6c3218523fc156dcf6556202fe4a35e0af3c4047032c889",
+    "model.py": "186bd70ddb28b2a2700dc565f3781df3ce759ebac2c80a582c5506b28491ffc4",
+    "physics.py": "61f0d36322187b32316ca2e3eb777880bc8df286172113fe69569ff029be0519",
+    "probe/falsify.py": "d2ec1eccbc50f4728c5a10c19c9b0d60b5375a32322019dc6c10c3348c9009cb",
+    "probe/rotations.py": "ce421daddfeee60e489b89ea9205a4a4cca16ab98df74166c23b4e8c62004935",
+    "probe/screen.py": "5d07204e299397433204088646a287980f10bfaeb8d0f9586d6abca03f01adae",
+    "rescue.py": "ea7e07a66601df8a8843915ebad23ebffdaac8f0ae41662604e82be3c8a122b1",
+    "six.py": "5beb68ececd7ad4be1256ca77bd5d305832696e38fe4b4bea9120c2bcafd6ca1",
+    "six/local/final.npz": "8c6ae6a7f6e32dc30c0296fc262b11ac8c4a107fbe0b144e3bdc20d6097e0165",
+    "six/local/training.json": "a297677c320e6dde70bb47d563c6baeec941b78ce444c8e4c533bc55d4ad04c9",
+    "train.py": "37b1afe2d85dfe04449317d2e36d66ce2869e1c3dc22d6804887f7bf5f00b95b",
+    "witness/PROTOCOL.md": "fe87a38ffa587dd37a43b42cb25a027d9ff2860fd1e51ae2a4f26f4db816fef3",
+    "witness/guard.py": "1baf1318a0b00a07f576480d2f0bb21b66a8be4b334e603a469e9a220cf27088",
+    "witness/predict.py": "e26998bbc5a3e5467a9ed621221426447e5ba596c401c3dadafba3095531148c",
+    "witness/proof.py": "b4c363f13268d6ccedc98e7f8a398fffaed00f8791a93b80c832c10b6c36f222",
+    "witness/score.py": "0722c231298cf41a90157e794042b1f7765828f104921981a4e28d6362b39c9b",
+    "witness/verify.py": "647bf7d6fa546b9f1ae0d1a560386a5150d6f4184632cd8d89f8c5ea66d63a56"
+  },
+  "radii": [
+    550,
+    545
+  ],
+  "references": [
+    "ct",
+    "photo"
+  ],
+  "starts": [
+    0,
+    45,
+    90,
+    135
+  ]
+}

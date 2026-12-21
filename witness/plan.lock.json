@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:28:11+00:00",
+  "sha256": "361d47a166a864443e95f2341fa951f6823ac09503a175d458ede062ea38357f",
+  "snapshot": {
+    "run": "ct-witness-test",
+    "created_utc": "2026-12-21T08:28:11+00:00",
+    "stage": "confirmation",
+    "parent_run": "ct-falsify",
+    "question": "Does one unused midpoint view establish meaningful, verifiable minimum errors in sparse-view neural segmentations on previously untouched objects?",
+    "user_and_decision": "An engineer deciding when a reconstructed image must be wrong under a specified imaging model. A zero lower bound supplies no guarantee that the image is correct.",
+    "closest_work_and_urls": "https://doi.org/10.1016/j.dam.2012.11.010 binary quality upper bounds and https://arxiv.org/abs/2612.13566 adaptive scans. Theory and prior limits in probe/README.md.",
+    "novel_difference": "Test conditional minimum Hamming errors rather than learn another view policy. Audit a GPU-trained estimator and TV/binary estimator with a standalone integer checker. Full preregistration witness/PROTOCOL.md.",
+    "data_version_access_and_rights": "HTC 2022 CC BY 4.0 https://doi.org/10.5281/zenodo.8041800. Source hashes locked in importer and archive reader. Only the solid calibration disc, D for rehearsal, and the allocated H.",
+    "ground_truth_and_limitations": "Full-scan FBP segmentation and optical photo mask with shared registration. Command checks all five rows per mask. Insufficient calibration for scanner truth or safety.",
+    "independent_unit_and_split": "All 14 A and C discs previously sealed in ALLOCATION.md. Relative 0,45,90,135, held 22.5. Four starts averaged per part. Preserve all. Hash all four-view forecasts, hash all five-view forecasts, hash derived measurements and signed contrasts, then open labels. Rehearsal D only.",
+    "baselines_and_budget": "Fixed trained 783201 neural plus, calibrated 0.0012 binary TV, conventional triangle and maximum leverage bounds. Four and five angle predictions. Integer Q16384. Absolute error budget 550, drift-adjusted 545. Verify every row using independent NumPy checker.",
+    "primary_metric_and_minimum_effect": "All 56 starts admit both proxies at all five angles, no flags, no invalid certificates. Neural floor divided by observed disagreement count averages at least 10% CT and 8% optical, at least 8 of 14 objects improve. CT mean gain at least .05 with 2.5% paired bootstrap limit positive, and at least .05 over triangle. 20000 draws seed 920381, level grouping sensitivity.",
+    "stop_condition": "Any primary miss stops. Missing or malformed sources inconclusive. Keep all other results descriptive. Do not select a replacement family.",
+    "negative_control": "Both admitted proxies must yield zero floors. Compare largest coefficient version, elementary triangle, same fixed estimator recomputed using all five. Verify all integer bounds independently. No accuracy or acquisition policy claim.",
+    "cost_ceiling_and_time_limit": "0 CU, local CPU. No network retrieval needed in the original run. 45 minutes for confirmation including replay, 5 GB storage floor.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B witness/guard.py --check && python -B witness/predict.py four --check && python -B witness/predict.py five --check && python -B witness/proof.py --check && python -B witness/verify.py && python -B witness/score.py --check  # SHA256 47b923cf6c7963d69d105de59822a4231d28366c4c87e328e3ec5b09249713f9"
+  }
+}
