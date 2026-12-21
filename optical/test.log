@@ -1,0 +1,11 @@
+Exhaustive count states 6188 truth size intervals 32028
+Independent prevalence scans 96
+Separately optimized lower -79/110 shared lower 1/10
+Interior minimum (35, 39, 29, 7) (0, 26, 20, 5) (35, 26, 20, 5) -139/2156 (1, 26, 20, 5)
+Arbitrary precision passed
+Synthetic radius 0 sizes (8328, 8328, 8328, 138493) delta 0.1138329 0.1138329
+Synthetic radius 1 sizes (7912, 8328, 8752, 138493) delta 0.1028652 0.1164047
+Synthetic radius 2 sizes (7504, 8328, 9184, 138493) delta 0.0592798 0.1179838
+Synthetic radius 3 sizes (7056, 8328, 9696, 138493) delta 0.012736 0.1198483
+Synthetic radius 5 sizes (6196, 8328, 10756, 138493) delta -0.0725986 0.1240188
+PASS

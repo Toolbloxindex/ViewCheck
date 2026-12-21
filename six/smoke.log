@@ -1,0 +1,10 @@
+2 files reformatted
+4 torch.Size([2, 4, 140]) 0.108489990234375
+loss 0.84351
+6 torch.Size([2, 6, 140]) 0.17828369140625
+loss 0.66118
+8 torch.Size([2, 8, 140]) 0.0863037109375
+loss 0.66511
+12 torch.Size([2, 12, 140]) 0.071868896484375
+loss 0.70991
+CPU gradients PASS

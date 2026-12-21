@@ -1,0 +1,5 @@
+Both transform directions and nearest-cell placement PASS
+Photo extraction, four starts, 25 common shifts and radius bounds PASS
+Synthetic nominal delta 0.1068972 common translation range 0.0433093 0.1282073
+Invalid input checks PASS
+PASS

@@ -1,0 +1,80 @@
+{
+  "angles": {
+    "12": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0,
+      120.0,
+      135.0,
+      150.0,
+      165.0
+    ],
+    "4": [
+      0.0,
+      45.0,
+      90.0,
+      135.0
+    ],
+    "6": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0
+    ],
+    "8": [
+      0.0,
+      22.5,
+      45.0,
+      67.5,
+      90.0,
+      112.5,
+      135.0,
+      157.5
+    ]
+  },
+  "groups": [
+    "01b",
+    "02b",
+    "03b",
+    "04b",
+    "05b",
+    "06b",
+    "07b"
+  ],
+  "settings": {
+    "steps": 512,
+    "tv_penalties": [
+      0.00035,
+      0.0012,
+      0.004,
+      0.014
+    ]
+  },
+  "sha256": {
+    "ALLOCATION.md": "b8374a5096148b5f2c8c5200774cdc91c6708e4aef2bb4ee71038a7c1597f2aa",
+    "acquire.py": "d29fa53c48957e9027d03f4f3f703c11f7a37d6d3b7a55f5a12606a1f418f9fe",
+    "allocation.json": "4713c34cb2ff6c68dfe89f3b93cfd8303d6d865c12e5d6f6f0c310e3b8ed8a03",
+    "bench.py": "3618303a057607af1abe800ce3ae611480d4976d5788f980b4ed027ef9eaa8d6",
+    "discs.py": "c9a25adc6f060b8eb9e34c434e8a08e8b155ca499a1dbfb92adb456fe2f0cb46",
+    "geometry.py": "23c2e52634f9920a7d5b7a8f2d340c177b97f86ef3a0ce0cb92237468f1768e6",
+    "model.py": "186bd70ddb28b2a2700dc565f3781df3ce759ebac2c80a582c5506b28491ffc4",
+    "physics.py": "61f0d36322187b32316ca2e3eb777880bc8df286172113fe69569ff029be0519",
+    "rescue.py": "ea7e07a66601df8a8843915ebad23ebffdaac8f0ae41662604e82be3c8a122b1",
+    "six/plan.lock.json": "b1495837bfc4fdaae165373dba22e4fa7dc5aec1dd0d5239a57835c95a58d845",
+    "sparse.py": "7cd01527bfcb465512b987c5a43a26785fe6d9c438285efd75616cb3316de28e",
+    "train.py": "37b1afe2d85dfe04449317d2e36d66ce2869e1c3dc22d6804887f7bf5f00b95b"
+  },
+  "starts": [
+    0,
+    45,
+    90,
+    135
+  ]
+}

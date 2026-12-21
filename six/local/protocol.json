@@ -1,0 +1,104 @@
+{
+  "angles": {
+    "12": [
+      0.0,
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0,
+      120.0,
+      135.0,
+      150.0,
+      165.0
+    ],
+    "4": [
+      0.0,
+      45.0,
+      90.0,
+      135.0
+    ],
+    "6": [
+      0.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0,
+      150.0
+    ],
+    "8": [
+      0.0,
+      22.5,
+      45.0,
+      67.5,
+      90.0,
+      112.5,
+      135.0,
+      157.5
+    ]
+  },
+  "groups": [
+    "01b",
+    "02b",
+    "03b",
+    "04b",
+    "05b",
+    "06b",
+    "07b"
+  ],
+  "settings": {
+    "batch": 12,
+    "chosen": "plus",
+    "lr_end": 6e-05,
+    "lr_start": 0.00115,
+    "pattern": [
+      6,
+      4,
+      6,
+      8,
+      6,
+      4,
+      6,
+      12,
+      8,
+      6,
+      4
+    ],
+    "seeds": {
+      "local": 783201,
+      "replica": 290143
+    },
+    "steps": 2048
+  },
+  "sha256": {
+    "ALLOCATION.md": "b8374a5096148b5f2c8c5200774cdc91c6708e4aef2bb4ee71038a7c1597f2aa",
+    "acquire.py": "d29fa53c48957e9027d03f4f3f703c11f7a37d6d3b7a55f5a12606a1f418f9fe",
+    "allocation.json": "4713c34cb2ff6c68dfe89f3b93cfd8303d6d865c12e5d6f6f0c310e3b8ed8a03",
+    "bench.py": "3618303a057607af1abe800ce3ae611480d4976d5788f980b4ed027ef9eaa8d6",
+    "discs.py": "c9a25adc6f060b8eb9e34c434e8a08e8b155ca499a1dbfb92adb456fe2f0cb46",
+    "fit_six.py": "058c75f0b65acfb165f70927310931c53f1fd50d11f32b55c215586d6f1384f5",
+    "gain.py": "3e00cb43f9745dbfd16140191fef875a85911cc94539da69c917596fc4831de8",
+    "geometry.py": "23c2e52634f9920a7d5b7a8f2d340c177b97f86ef3a0ce0cb92237468f1768e6",
+    "learned.py": "2dceee1fbb8d9ea0e6c3218523fc156dcf6556202fe4a35e0af3c4047032c889",
+    "model.py": "186bd70ddb28b2a2700dc565f3781df3ce759ebac2c80a582c5506b28491ffc4",
+    "physics.py": "61f0d36322187b32316ca2e3eb777880bc8df286172113fe69569ff029be0519",
+    "rescue.py": "ea7e07a66601df8a8843915ebad23ebffdaac8f0ae41662604e82be3c8a122b1",
+    "six.py": "5beb68ececd7ad4be1256ca77bd5d305832696e38fe4b4bea9120c2bcafd6ca1",
+    "six/CALIBRATION.md": "a4c804f8fcd9fe7d6ffbee9268901acaa11c046c41c0d1839fe31c42006513d9",
+    "six/NEURAL.md": "02762dc89adb1fc6b6bba0c778dcdece088d766dea38790d3081c8ac10888060",
+    "six/calibrated/result.json": "f4d9da167a7e9ecbbd7f711bbd8ebb021df254043c623b342284aabe7c2d5b87",
+    "six/classic/result.json": "4c2d70d08bb5107e1423218f2586a6783ca5c5fe02fc7fdcee848a2fe856895a",
+    "six/plan.lock.json": "b1495837bfc4fdaae165373dba22e4fa7dc5aec1dd0d5239a57835c95a58d845",
+    "smoke_six.py": "9fd4fdeb89351961cab3594e36fe132538098e421719617c9b829f536f1e7635",
+    "sparse.py": "7cd01527bfcb465512b987c5a43a26785fe6d9c438285efd75616cb3316de28e",
+    "train.py": "37b1afe2d85dfe04449317d2e36d66ce2869e1c3dc22d6804887f7bf5f00b95b"
+  },
+  "starts": [
+    0,
+    45,
+    90,
+    135
+  ]
+}

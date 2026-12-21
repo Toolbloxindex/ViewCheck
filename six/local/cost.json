@@ -1,0 +1,81 @@
+{
+  "colab": 0,
+  "device": "NVIDIA GeForce RTX 3070",
+  "paid": 0,
+  "points": [
+    {
+      "allocated": 0,
+      "busy": 23.0,
+      "cpu": 5.546875,
+      "free_mib": 6984.0,
+      "reserved": 0,
+      "rss": 634830848,
+      "tag": "start",
+      "temperature": 40.0,
+      "wall": 0.2339999999385327,
+      "watts": 29.57
+    },
+    {
+      "allocated": 334707200,
+      "busy": 85.0,
+      "cpu": 7.875,
+      "free_mib": 6400.0,
+      "reserved": 545259520,
+      "rss": 1301393408,
+      "tag": "inference-6",
+      "temperature": 44.0,
+      "wall": 2.6869999999180436,
+      "watts": 73.61
+    },
+    {
+      "allocated": 343329792,
+      "busy": 29.0,
+      "cpu": 9.53125,
+      "free_mib": 6396.0,
+      "reserved": 549453824,
+      "rss": 1318264832,
+      "tag": "inference-4",
+      "temperature": 47.0,
+      "wall": 4.530999999959022,
+      "watts": 90.25
+    },
+    {
+      "allocated": 343517184,
+      "busy": 68.0,
+      "cpu": 11.203125,
+      "free_mib": 6396.0,
+      "reserved": 549453824,
+      "rss": 1324646400,
+      "tag": "inference-8",
+      "temperature": 43.0,
+      "wall": 6.311999999918044,
+      "watts": 75.94
+    },
+    {
+      "allocated": 343517184,
+      "busy": 93.0,
+      "cpu": 12.953125,
+      "free_mib": 6431.0,
+      "reserved": 549453824,
+      "rss": 1327161344,
+      "tag": "inference-12",
+      "temperature": 48.0,
+      "wall": 8.218000000109896,
+      "watts": 95.45
+    },
+    {
+      "allocated": 343517184,
+      "busy": 93.0,
+      "cpu": 12.96875,
+      "free_mib": 6431.0,
+      "reserved": 549453824,
+      "rss": 1327161344,
+      "tag": "end",
+      "temperature": 48.0,
+      "wall": 8.327999999979511,
+      "watts": 95.45
+    }
+  ],
+  "start": "2026-12-21T03:21:45.942+00:00",
+  "torch": "2.10.0+cu128"
+}

@@ -1,0 +1,4 @@
+Rational constants PASS (Fraction(981747704246810387, 312500000000000000), Fraction(6283185307179586477, 2000000000000000000))
+All 28 schedules verified over 6650 designated wrap gaps
+Small-gap cases (L, k, m, D-km) [(90, 3, '2677/100', '969/100'), (90, 4, '2161/100', '89/25'), (80, 4, '1179/50', '142/25'), (70, 4, '2567/100', '183/25'), (60, 4, '1393/50', '214/25')]
+Table replay PASS

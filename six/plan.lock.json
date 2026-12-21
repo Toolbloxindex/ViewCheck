@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T03:06:03+00:00",
+  "sha256": "659541b84826e4d80bbd8401a31cdbccc39f1a5dadb16559f39eb45e53cfbf98",
+  "snapshot": {
+    "run": "ct-six",
+    "created_utc": "2026-12-21T03:06:03+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a synthetic-only neural prior correct an ultra-sparse six-view CT reconstruction on real physical objects and beat tuned iterative reconstruction?",
+    "user_and_decision": "Seek useful hole localization with 6 directions rather than a 35-position acquisition. This is measured central fan data, retrospective. There is no claim of timing, dose savings, product safety, or generalization to arbitrary materials.",
+    "closest_work_and_urls": "https://www.sciencedirect.com/science/article/pii/S014381662600206X already reports six-view CT reconstruction. https://doi.org/10.3934/ammc.2023007 model-based HTC, https://homepages.cwi.nl/~kbatenbu/papers/basij_tip_2011.pdf discrete algebraic reconstruction, https://arxiv.org/abs/1807.09196 convex binary tomography.",
+    "novel_difference": "Develop a small learned, forward-model conditioned method for extremely few X-rays with cheap physics correction, numerical reproducibility, calibrated against a blank and independently compared with photographs. Known class of objects. A prior alone or a single high score is insufficient for professional utility.",
+    "data_version_access_and_rights": "Public Meaney et al. HTC 2022 Zenodo 8041800 v1.4.0 CC BY 4.0, original sources by digest. No downloaded software. Use the same seven B parts for classical baseline tuning and development. Only synthetic simulation trains models. No A or C access.",
+    "ground_truth_and_limitations": "Mean per-object Dice on inferred internal holes vs full-data threshold reference, supersampled by geometry.reference. Also compare with photographic masks after primary score. A different contrast shares image registration and may disagree at boundaries.",
+    "independent_unit_and_split": "Seven B objects, all starts 0,45,90,135, each object is a unit. One common blank. Teaching data and B results can inform training simulator and parameter choices. Never use H. Additional 4,8,12 view checks diagnostic, 35 uniform FBP reference.",
+    "baselines_and_budget": "Six physical source directions at 0,30,60,90,120,150 from each start. Compare against strongest on B among SIRT with positivity and upper box, TV at four penalties and a discretized binary correction. Include ramp FBP. Fix TV schedule before computing. Candidate a simulation-trained CNN using iterative features or unrolled projection residuals, deterministic selected step and seed before training. More than one variant is permitted in this explicit development study. Report all, with no validation credit before H.",
+    "primary_metric_and_minimum_effect": "A candidate must achieve six-view mean Dice >=0.92, gain >=0.015 over best classical single rule at six views, beat that rule on at least 5/7 objects, and lose no more than 0.02 on the worst object relative to it. Also measure 8- and 4-view results and strongest conventional across these budgets. Secondary flags cover lost large holes, invented large structures, boundary alignment, and area errors.",
+    "stop_condition": "Below criteria STOP this comparison, consider direction-specific or uncertainty goals. Failure of an instrument or annotation check yields inconclusive. Require H and external validation before any broad GO.",
+    "negative_control": "Deny unselected row access, compare wrong row order after projection. Verify discrete adjoint or report tolerance. Measure native grid aliasing and threshold effects. Freely dispersed 35 baseline and 4/8 brackets. Include optical registration sensitivity when available.",
+    "cost_ceiling_and_time_limit": "Local RTX 3070 only, exclusive GPU <=1800 GPU s across tests and training, 74 C stop, <=4GB allocated. <450 MB incremental. No paid resources. Independent of concurrent research, stop by 04:10 UTC. No H.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B sparse.py --check && python -B six.py --check"
+  }
+}

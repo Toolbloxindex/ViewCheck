@@ -1,0 +1,35 @@
+htc2022_01b_photo.png bytes 462821 sha256 f4af521ba9defba019b333f322c78d1b7f2deaf73073f00a2f2026832b8f0df3
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 204, 'dark_in_band': 0.9371} quantiles [115. 150. 165. 179. 193. 215. 250.]
+Area, count, sorted largest areas 16930 78 [3530, 3491, 3450, 3316, 179, 173, 136, 121, 104, 89, 85, 82, 76, 73]
+mask-uint8-sha256 0f10662bd900ca79af678fbe553af4ef96c40da9466385bf2691bdff1770dca5
+htc2022_02b_photo.png bytes 461510 sha256 2d271c7142fb05b50d07ceb21320cbd105ca2c60cd983974743e11f1057f7df4
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 207, 'dark_in_band': 0.9901} quantiles [116. 153. 166. 179. 194. 247. 253.]
+Area, count, sorted largest areas 22852 21 [3939, 3911, 3790, 3769, 3429, 2970, 255, 205, 148, 73, 61, 53, 49, 47]
+mask-uint8-sha256 2637254d5ca31f36ab21baaa22e1ec2d99e8096a34884d7e5216ded379eb5a5d
+htc2022_03b_photo.png bytes 428752 sha256 201518dc4ad5769a9d1bef70720288dd4155537f62e1a010d3c266119bfe929f
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 205, 'dark_in_band': 0.9627} quantiles [111. 149. 164. 185. 246. 248. 254.]
+Area, count, sorted largest areas 52433 35 [7062, 6055, 5909, 5256, 4886, 4379, 4317, 4065, 2737, 2625, 2621, 1798, 159, 50]
+mask-uint8-sha256 9eadc0fcc635c51abc3de77dfdcf4f44ace6e88d5e5eebba127cbe86b8d4e0f0
+htc2022_04b_photo.png bytes 406505 sha256 7856059d1d0473c25711f492d0288fabb5fa59e1d15da785828533a70a4039b6
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 196, 'dark_in_band': 0.9549} quantiles [ 96. 139. 157. 229. 242. 245. 253.]
+Area, count, sorted largest areas 72233 16 [10148, 8490, 7184, 6637, 6321, 6295, 5899, 5696, 5672, 3783, 3518, 2535, 25, 25]
+mask-uint8-sha256 3991081bfe76ea7daf76d364ea6088a8f0a50eafbe03ea3117f0829d240c3f54
+htc2022_05b_photo.png bytes 455802 sha256 5d021d1598b2b03ca9dad17420cf96061d7f7bdd9e830ccf0e83988b27a73bd8
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 208, 'dark_in_band': 0.9708} quantiles [106. 150. 165. 181. 199. 250. 253.]
+Area, count, sorted largest areas 26955 35 [3594, 3103, 3038, 2985, 2549, 2462, 2400, 2291, 2206, 1468, 148, 65, 64, 56]
+mask-uint8-sha256 dd9f7efab58301ae8a9bdd59fc6d6d23505caca1fd66e433f6690b34bc13c729
+htc2022_06b_photo.png bytes 425205 sha256 a3edd90b7f7918e6e46fd571c26e6fdf72a1f728b4d764a41a6c1eb651b9ff47
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 208, 'dark_in_band': 0.9719} quantiles [107. 153. 169. 186. 246. 250. 255.]
+Area, count, sorted largest areas 45178 28 [6126, 5623, 5092, 4924, 4852, 4461, 4236, 3809, 3550, 1918, 112, 74, 70, 44]
+mask-uint8-sha256 c20af2dbb10d625fc564c29057e33c122caca4c7bb439a623946d866691903e6
+htc2022_07b_photo.png bytes 433868 sha256 7d132bd5103523802112dcb1a7a0384d1247c9b7e4acd3c585ee0a54450eb17f
+PNG RGB (512, 512) alpha range (255, 255)
+{'threshold': 201, 'dark_in_band': 0.9932} quantiles [ 94. 139. 157. 176. 244. 247. 254.]
+Area, count, sorted largest areas 50314 10 [9753, 8909, 5103, 4952, 4844, 4001, 3988, 3866, 2821, 2077]
+mask-uint8-sha256 d2e7b068df66b4391245091ecfce309cac90de091773336cfe3fdcef16d29eb7
