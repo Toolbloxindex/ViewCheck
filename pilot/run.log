@@ -1,0 +1,30 @@
+Source lock 7e84f3e914d1ae69315d4649465750c28d5ce9f586c965f4ee8a5bcb23653ff5
+Parameters 263185
+Train 1 loss 1.55242 wall 5.28 peak 482344960 C 25.0
+Train 64 loss 0.97937 wall 7.88 peak 486539264 C 30.0
+Train 128 loss 0.61947 wall 10.09 peak 486539264 C 32.0
+Train 192 loss 0.39989 wall 12.52 peak 486539264 C 32.0
+Train 256 loss 0.27631 wall 14.81 peak 488636416 C 33.0
+Train 320 loss 0.21887 wall 17.28 peak 488636416 C 34.0
+Train 384 loss 0.18807 wall 19.69 peak 488636416 C 33.0
+Train 448 loss 0.16701 wall 22.16 peak 488636416 C 34.0
+Train 512 loss 0.15614 wall 24.48 peak 488636416 C 34.0
+Train 576 loss 0.14234 wall 26.77 peak 488636416 C 35.0
+Train 640 loss 0.13546 wall 29.09 peak 488636416 C 35.0
+Train 704 loss 0.1296 wall 31.41 peak 488636416 C 36.0
+Train 768 loss 0.12949 wall 33.55 peak 488636416 C 37.0
+Train 832 loss 0.1232 wall 35.81 peak 488636416 C 37.0
+Train 896 loss 0.12227 wall 38.0 peak 488636416 C 37.0
+Train 960 loss 0.11475 wall 40.19 peak 488636416 C 38.0
+Train 1024 loss 0.11404 wall 42.5 peak 488636416 C 38.0
+Train 1088 loss 0.11274 wall 44.69 peak 488636416 C 39.0
+Train 1152 loss 0.10684 wall 47.12 peak 488636416 C 39.0
+Train 1216 loss 0.10653 wall 49.44 peak 488636416 C 38.0
+Train 1280 loss 0.10494 wall 51.7 peak 488636416 C 40.0
+Train 1344 loss 0.10558 wall 54.0 peak 488636416 C 40.0
+Train 1408 loss 0.10185 wall 56.33 peak 488636416 C 39.0
+Train 1472 loss 0.10368 wall 58.59 peak 488636416 C 41.0
+Train 1536 loss 0.10136 wall 60.84 peak 488636416 C 41.0
+Means {'sector_sirt': 0.31642, 'sector_fbp': 0.54969, 'sector': 0.87034, 'extend_sirt': 0.35309, 'extend_fbp': 0.57251, 'extend': 0.87668, 'spread_sirt': 0.83063, 'spread_fbp': 0.58943, 'spread': 0.92836, 'wrong': 0.79999, 'uniform_sirt': 0.96041, 'uniform_fbp': 0.9811}
+Gain 0.05167698138903287 wins 4 passed True
+Finish {'temperature': 36.0, 'watts': 77.7, 'busy': 1.0, 'free_mib': 6756.0, 'allocated': 394058240, 'reserved': 488636416, 'wall': 63.03099999995902, 'cpu': 61.0, 'tag': 'end', 'rss': 1579679744}

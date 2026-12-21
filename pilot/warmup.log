@@ -1,0 +1,5 @@
+Forward solid mean absolute discrepancy 0.002413643764499763
+Synthetic torch.Size([6, 35, 140]) torch.Size([6, 2]) torch.Size([6, 128, 128]) torch.Size([6, 12, 128, 128]) -2.6359331607818604 2.8771421909332275
+loss 1.5564018487930298
+SIRT 0.08841991424560547
+health {'temperature': 24.0, 'watts': 54.73, 'busy': 17.0, 'free_mib': 6696.0, 'allocated': 482049536, 'reserved': 551550976, 'wall': 1.2340000001713634, 'cpu': 4.5625, 'tag': 'end', 'rss': 1363996672}

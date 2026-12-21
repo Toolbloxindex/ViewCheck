@@ -1,0 +1,6 @@
+Source lock 7e84f3e914d1ae69315d4649465750c28d5ce9f586c965f4ee8a5bcb23653ff5
+Parameters 263185
+Means {'sector_sirt': 0.31642, 'sector_fbp': 0.54969, 'sector': 0.87034, 'extend_sirt': 0.35309, 'extend_fbp': 0.57251, 'extend': 0.87668, 'spread_sirt': 0.83063, 'spread_fbp': 0.58943, 'spread': 0.92836, 'wrong': 0.79999, 'uniform_sirt': 0.96041, 'uniform_fbp': 0.9811}
+Gain 0.05167698138903287 wins 4 passed True
+Finish {'allocated': 0, 'reserved': 0, 'temperature': 0, 'wall': 33.625, 'cpu': 36.8125, 'tag': 'end', 'rss': 691712000}
+PASS score replay

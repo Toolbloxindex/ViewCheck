@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T02:42:47+00:00",
+  "sha256": "0753cee709d40f385097ad87241a26a1154b12af8d1c2f3bf593cded525b0070",
+  "snapshot": {
+    "run": "ct-witness",
+    "created_utc": "2026-12-21T02:42:47+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a model trained solely on simulated drilled objects recover missing holes on real fan-beam CT using four strategically dispersed additional radiographs?",
+    "user_and_decision": "Manufacturing research pilot. Recover an object in a tightly sampled 30 degree sector and use four independent exposures as an audit or correction. Count physical views, not runtime as dose. Seek quantified measured utility against equally expensive angle placements. No safety or clinical claims.",
+    "closest_work_and_urls": "https://zenodo.org/records/8041800 is the public HTC 2022 archive. Limited-angle CT, learned reconstructions and active placement are established. https://www.mdpi.com/2313-433X/10/9/208 addresses task-specific active acquisition. https://ir.cwi.nl/pub/34320/34320.pdf studies policy learning. Comparison against a strong schedule and independent optical audit precedes any innovation claim.",
+    "novel_difference": "Train no real labels. Use ray geometry, an attenuation profile from the public solid calibrator and generated void patterns for training. Predict an internal void map from a sector and from a matched four-view supplement. If there is headroom, test learned risk targeting or even sparser acquisition on additional unseen parts under separate locks.",
+    "data_version_access_and_rights": "Meaney, Silva de Moura, Juvonen and Siltanen, CC BY 4.0, Zenodo 8041800. Public teaching data MD5 185a0ad518e4c6cd9c4153f6060ef327 SHA256 0b7aa2a252ff63d07a9aa3d9f9af218a57f0da1f4bb8fb5e00e6c6595ce18472. Only the teaching files plus new synthetic examples here. Local GPU, no uploads.",
+    "ground_truth_and_limitations": "Primary internal-void Dice at 128 squared resolution against downsampled full-data FBP segmentations. No claim these are manufactured truth. Full-FBP images, masks, angle statistics and object counts are known development information, never network inputs. Also report missed or invented large components and pixel errors. The test scans include aligned optical photographs for a later independent audit.",
+    "independent_unit_and_split": "Four full teaching scans ta to td, all development, not independent evaluation. Start at integer degrees 0,45,90,135 on each. Average starts per object and objects equally. One solid disc calibrates monotone thickness response. The separate 21 official tests, supplied limited angles, photographs and masks remain sealed.",
+    "baselines_and_budget": "31 views at one-degree intervals spanning 30°, at identical budget 35 extend by 31,32,33,34° or use dispersed 60,90,120,150° from the start. Report the same network with and without added rays and a direct physics-only limited reconstruction with consistent geometry. Check the rival uniform 35 over the entire 180° separately if relevant. There is no claim this beats an unconstrained scan.",
+    "primary_metric_and_minimum_effect": "As an early feasibility gate, the synthetic-only model with dispersed views must reach mean void Dice >=0.80 and improve over the same learned reconstruction on the 35-view consecutive acquisition by >=0.04, positive mean effect on at least 3/4 teaching objects. Evaluate the final fixed-step model, no real-label checkpoint selection. Report timings and actual examples even on failure.",
+    "stop_condition": "Score below either threshold or no benefit on three objects means STOP on this first model. A failed geometry check or interrupted run is inconclusive. Keep failed attempts. Do not spend CU. A different question may continue using development material only.",
+    "negative_control": "Verify real-angle orientation against full FBP and analytic solid-disc path geometry. Compare a corrupted extra-view ordering as a negative control. Models receive the supplied angles only, never masks or true hole counts. Reference mask may define scoring ROI only.",
+    "cost_ceiling_and_time_limit": "Local 3070 one process. 480 seconds GPU wall plus 180 additional seconds of tests, 4 GB CUDA allocator ceiling, 74 C stop, 1 CPU thread, 500 MB new permanent disk. No concurrent GPU jobs. Zero Colab or Neon. No purchases.",
+    "command": "cd ../ViewCheck && python -B geometry_check.py && python -B train.py --check"
+  }
+}
