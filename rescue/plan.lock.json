@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T02:59:48+00:00",
+  "sha256": "766b547016f26edbe8c01d3fa0a2d1c7189c42c2d89f4d572d6cdc9e2dd5c883",
+  "snapshot": {
+    "run": "ct-rescue",
+    "created_utc": "2026-12-21T02:59:48+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "How much of the region missed by a learned sector prediction can be corrected by physical iterative reconstruction with four dispersed auxiliary projections?",
+    "user_and_decision": "Operator already has an arc. Decide whether an extra acquisition can improve a geometry-limited segmentation beyond standard iterative baselines before spending time training any new model.",
+    "closest_work_and_urls": "https://doi.org/10.5281/zenodo.8041800 HTC2022. https://doi.org/10.3934/ammc.2023010 limited angle CT. https://doi.org/10.3934/ammc.2025010 policy learning and https://www.mdpi.com/2313-433X/10/9/208 active task planning.",
+    "novel_difference": "Direct measured native views, pre-frozen teacher, binary constrained SIRT and an independent geometry schedule. Compare using the original 31 + 4 budget. Determine if simple data-fidelity iterations from that prior can close the gap or if improvement requires a learned update.",
+    "data_version_access_and_rights": "Meaney et al CC BY 4.0 Zenodo 8041800 v1.4.0 teaching and seven B discs. ALLOCATION.md sha b8374a5096148b5f2c8c5200774cdc91c6708e4aef2bb4ee71038a7c1597f2aa locked before archive download. No execution of downloaded scripts. A/C stay sealed.",
+    "ground_truth_and_limitations": "As in teaching, void Dice on pooled 128 square full FBP segmentation. Four starts fixed 0 45 90 135 degrees. Photo labels reserved to independent validation and calibration. Forecast written first.",
+    "independent_unit_and_split": "All seven B objects for development only. No selection. Report each object. Levels across B are different parts. No tuning on alternative starts counted as independent.",
+    "baselines_and_budget": "Original network, SIRT32 and SIRT256, input-corrupted control at the original 31+4; plus classical weighted SIRT256 on the 31 uniform sector, 35 extended, dispersed and worst-gap minimax offsets +61.5 +93 +124.5 +156, reference free angle uniform35. Proposed reconstruction uses a fixed 64 weighted SIRT iterations initialized at the pilot model dispersed segmentation probabilities. Give the 31-view sector half of the total least-squares weight for dispersed acquisitions in weighted SIRT.",
+    "primary_metric_and_minimum_effect": "Development gate prior + weighted SIRT on dispersed must achieve mean Dice >=0.90, beat pilot spread net alone by 0.01 and both cold weighted 256 SIRT dispersed schedules by 0.01, with at least 5/7 wins vs stronger cold weighted SIRT schedule. All seven objects required.",
+    "stop_condition": "If below threshold STOP this correction and seek stronger methods. A/C still sealed.",
+    "negative_control": "Corrupted additional views with reversed order, free placement and fan-gap optimized schedule. Enforce separate access to labels. Reject any angular geometry issue, flag cross-reference failures.",
+    "cost_ceiling_and_time_limit": "0 CU or purchases. 1 core, <=720s GPU (RTX3070) with local 74C guard, 4GB allocator, <=180 MB new storage. Test non-scored shapes and source keys before GPU. Offline CPU possible for replay.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B rescue.py --predict && python -B rescue.py --score"
+  }
+}
