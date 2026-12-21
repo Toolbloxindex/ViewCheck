@@ -1,0 +1,614 @@
+{
+  "primary": {
+    "radii": [
+      441,
+      317
+    ],
+    "six_admitted": 5,
+    "all_pass": 6,
+    "excluded_rows": 15,
+    "oracle": 2,
+    "fixed": 2,
+    "fixed_angles": [
+      105
+    ],
+    "mean_random": 0.409091,
+    "meets": false,
+    "by_object": {
+      "01b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "02b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "03b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          100,
+          105,
+          280
+        ],
+        "first_six_failing": []
+      },
+      "04b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          50,
+          55,
+          65,
+          70,
+          75,
+          105,
+          110,
+          140,
+          145,
+          155,
+          230,
+          235,
+          245,
+          250,
+          255,
+          260,
+          285,
+          290,
+          295,
+          320,
+          325,
+          330,
+          335,
+          345
+        ],
+        "first_six_failing": []
+      },
+      "05b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "06b": {
+        "six_prediction": false,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": [
+          30,
+          60,
+          90,
+          120,
+          150
+        ]
+      },
+      "07b": {
+        "six_prediction": false,
+        "six_references": false,
+        "valid_extras": 52,
+        "falsifying": [],
+        "first_six_failing": [
+          0,
+          60,
+          90,
+          120
+        ]
+      }
+    }
+  },
+  "tight": {
+    "radii": [
+      441,
+      197
+    ],
+    "six_admitted": 3,
+    "all_pass": 7,
+    "excluded_rows": 0,
+    "oracle": 2,
+    "fixed": 2,
+    "fixed_angles": [
+      115,
+      195,
+      200,
+      205
+    ],
+    "mean_random": 1.0,
+    "meets": false,
+    "by_object": {
+      "01b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "02b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          115,
+          195,
+          200,
+          205
+        ],
+        "first_six_failing": []
+      },
+      "03b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          10,
+          15,
+          20,
+          25,
+          35,
+          40,
+          45,
+          50,
+          55,
+          65,
+          70,
+          75,
+          80,
+          85,
+          95,
+          100,
+          105,
+          110,
+          115,
+          125,
+          130,
+          135,
+          140,
+          145,
+          155,
+          160,
+          165,
+          170,
+          175,
+          190,
+          195,
+          200,
+          205,
+          215,
+          220,
+          225,
+          230,
+          235,
+          240,
+          245,
+          250,
+          255,
+          260,
+          265,
+          270,
+          275,
+          280,
+          285,
+          290,
+          295,
+          300,
+          305,
+          310,
+          315,
+          320,
+          325,
+          330,
+          335,
+          340,
+          345,
+          350,
+          355
+        ],
+        "first_six_failing": []
+      },
+      "04b": {
+        "six_prediction": false,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": [
+          60,
+          150
+        ]
+      },
+      "05b": {
+        "six_prediction": false,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": [
+          90
+        ]
+      },
+      "06b": {
+        "six_prediction": false,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150
+        ]
+      },
+      "07b": {
+        "six_prediction": false,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150
+        ]
+      }
+    }
+  },
+  "wide": {
+    "radii": [
+      497,
+      494
+    ],
+    "six_admitted": 7,
+    "all_pass": 7,
+    "excluded_rows": 0,
+    "oracle": 2,
+    "fixed": 2,
+    "fixed_angles": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      35,
+      40,
+      45,
+      50,
+      55,
+      65,
+      70,
+      75,
+      80,
+      85,
+      95,
+      100,
+      105,
+      110,
+      115,
+      125,
+      130,
+      135,
+      140,
+      145,
+      155,
+      160,
+      165,
+      170,
+      190,
+      195,
+      200,
+      205,
+      215,
+      220,
+      225,
+      230,
+      235,
+      240,
+      245,
+      250,
+      255,
+      260,
+      265,
+      270,
+      275,
+      280,
+      285,
+      290,
+      295,
+      305,
+      310,
+      315,
+      320,
+      340,
+      345,
+      350,
+      355
+    ],
+    "mean_random": 1.848485,
+    "meets": false,
+    "by_object": {
+      "01b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "02b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "03b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "04b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "05b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [],
+        "first_six_failing": []
+      },
+      "06b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          35,
+          40,
+          45,
+          50,
+          55,
+          65,
+          70,
+          75,
+          80,
+          85,
+          95,
+          100,
+          105,
+          110,
+          115,
+          125,
+          130,
+          135,
+          140,
+          145,
+          155,
+          160,
+          165,
+          170,
+          175,
+          180,
+          190,
+          195,
+          200,
+          205,
+          210,
+          215,
+          220,
+          225,
+          230,
+          235,
+          240,
+          245,
+          250,
+          255,
+          260,
+          265,
+          270,
+          275,
+          280,
+          285,
+          290,
+          295,
+          300,
+          305,
+          310,
+          315,
+          320,
+          325,
+          335,
+          340,
+          345,
+          350,
+          355
+        ],
+        "first_six_failing": []
+      },
+      "07b": {
+        "six_prediction": true,
+        "six_references": true,
+        "valid_extras": 66,
+        "falsifying": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          35,
+          40,
+          45,
+          50,
+          55,
+          65,
+          70,
+          75,
+          80,
+          85,
+          95,
+          100,
+          105,
+          110,
+          115,
+          125,
+          130,
+          135,
+          140,
+          145,
+          155,
+          160,
+          165,
+          170,
+          190,
+          195,
+          200,
+          205,
+          215,
+          220,
+          225,
+          230,
+          235,
+          240,
+          245,
+          250,
+          255,
+          260,
+          265,
+          270,
+          275,
+          280,
+          285,
+          290,
+          295,
+          305,
+          310,
+          315,
+          320,
+          340,
+          345,
+          350,
+          355
+        ],
+        "first_six_failing": []
+      }
+    }
+  },
+  "worst": {
+    "01b": {
+      "ct": {
+        "gain": 255.218117,
+        "drift": 165.729176
+      },
+      "photo": {
+        "gain": 300.219028,
+        "drift": 240.001694
+      },
+      "neural": {
+        "gain": 258.788739,
+        "drift": 176.712558
+      }
+    },
+    "02b": {
+      "ct": {
+        "gain": 381.827248,
+        "drift": 183.202014
+      },
+      "photo": {
+        "gain": 374.117584,
+        "drift": 206.019671
+      },
+      "neural": {
+        "gain": 371.970418,
+        "drift": 200.777623
+      }
+    },
+    "03b": {
+      "ct": {
+        "gain": 159.283052,
+        "drift": 129.931034
+      },
+      "photo": {
+        "gain": 309.105518,
+        "drift": 286.754592
+      },
+      "neural": {
+        "gain": 342.599029,
+        "drift": 334.1377
+      }
+    },
+    "04b": {
+      "ct": {
+        "gain": 161.520142,
+        "drift": 122.946732
+      },
+      "photo": {
+        "gain": 240.967959,
+        "drift": 230.059916
+      },
+      "neural": {
+        "gain": 435.804867,
+        "drift": 434.053112
+      }
+    },
+    "05b": {
+      "ct": {
+        "gain": 267.187452,
+        "drift": 137.633072
+      },
+      "photo": {
+        "gain": 274.945612,
+        "drift": 228.133534
+      },
+      "neural": {
+        "gain": 311.550423,
+        "drift": 291.46531
+      }
+    },
+    "06b": {
+      "ct": {
+        "gain": 173.782042,
+        "drift": 156.197953
+      },
+      "photo": {
+        "gain": 316.454119,
+        "drift": 305.510467
+      },
+      "neural": {
+        "gain": 1069.368726,
+        "drift": 1033.604433
+      }
+    },
+    "07b": {
+      "ct": {
+        "gain": 211.500761,
+        "drift": 135.618194
+      },
+      "photo": {
+        "gain": 496.060644,
+        "drift": 493.823651
+      },
+      "neural": {
+        "gain": 1100.269857,
+        "drift": 1039.589466
+      }
+    }
+  }
+}

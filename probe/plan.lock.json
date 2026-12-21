@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:01:39+00:00",
+  "sha256": "0cd39d6c8faa8b4e68a197e1e972f12de201834e21f170073c37c53b331db318",
+  "snapshot": {
+    "run": "ct-probe",
+    "created_utc": "2026-12-21T08:01:39+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can one additional physical angle call out a six-view network's previously admissible CT prediction as inconsistent under an independently calibrated binary measurement model?",
+    "user_and_decision": "An operator wanting to disprove an attractive reconstruction. Upper bound the potential for any seventh-view choice before learning an acquisition rule. No claim of safety, dose or cost savings.",
+    "closest_work_and_urls": "https://arxiv.org/abs/2603.06852 ensemble view selection, https://arxiv.org/abs/2612.13566 adaptive scans, https://www.sciencedirect.com/science/article/pii/S0166218X14000626 quality bounds in binary tomography.",
+    "novel_difference": "Use a frozen neural segmentation and a bounded-error test under an integer approximation. Ask whether any selectable future ray can rule out the image, before attempting learned selection. Optimism is intentional in this screening upper bound.",
+    "data_version_access_and_rights": "HTC2022 CC BY 4.0, https://doi.org/10.5281/zenodo.8041800. Only B and solid disc. Isolate from the unrevealed 14 A and C objects.",
+    "ground_truth_and_limitations": "Full-FBP void proxy and matched photographs in the same frame. For every candidate and original angle require the proxy to satisfy the same measurement model. Unknown physical truth and endpoints. Original acceptance for six is already known.",
+    "independent_unit_and_split": "All seven B objects at start 0, grouped by object. Use only 0,30,60,90,120,150 for calibration and the existing 6-plus forecast. Retrospective search over 66 remaining five-degree positions for an oracle upper bound. No holdout claim.",
+    "baselines_and_budget": "An all-zero-extra policy. Any one new row by an oracle. Calibration from original six plus separate solid, frozen per object. Test the original epsilon 197 for CT and 317 for CT and optical, measured residual radius 441, then a sensitivity enlarged only to cover both references at all angles. Also report the strongest fixed and mean angle.",
+    "primary_metric_and_minimum_effect": "At least 3/7 previously feasible images can be falsified individually by some available extra angle with both proxies admissible under the wider fixed model. A useful selector would need at least one more object than the best single fixed angle. Report tighter model results separately.",
+    "stop_condition": "Miss either primary requirement and stop the acquisition claim. An unvalidated error model cannot support an absolute guarantee. Calibration overrun requires recording and wider sensitivity only, never relaxing the primary rule.",
+    "negative_control": "CT and photograph masks as candidate reconstructions, fixed-angle and random controls, reject any interpretation of disagreement as guaranteed physical error without a valid model.",
+    "cost_ceiling_and_time_limit": "Zero CU. CPU first, 360 s CPU and 1 GB working memory target. Reuse local archives, no A/C or remote data.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B probe/screen.py --check"
+  }
+}

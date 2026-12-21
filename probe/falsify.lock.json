@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T08:11:43+00:00",
+  "sha256": "07b7a347f3b51fb34e72e15ee8d9caac4c28fc61b086385f05be05d3759c198f",
+  "snapshot": {
+    "run": "ct-falsify",
+    "created_utc": "2026-12-21T08:11:43+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a fixed unused projection prove a meaningful minimum number of wrong pixels in a neural reconstruction, conditional on a conservative error budget?",
+    "user_and_decision": "An engineer deciding whether to distrust a plausible segmented CT. No inference of physical truth without verified geometry and calibration.",
+    "closest_work_and_urls": "https://doi.org/10.1016/j.dam.2012.11.010 considers binary quality upper bounds. https://arxiv.org/abs/2603.06852 and https://arxiv.org/abs/2612.13566 consider view choice.",
+    "novel_difference": "Use an unused mid-angle row to establish lower bounds on prediction errors. Verify with signed integer contrasts against fan geometry, including gain uncertainty, without known geometry of the part. No new acquisition algorithm or priority claim.",
+    "data_version_access_and_rights": "CC BY 4.0 HTC 2022 https://doi.org/10.5281/zenodo.8041800 only solid and seven development B objects.",
+    "ground_truth_and_limitations": "Full FBP and registered photograph void masks. Require that both match the assumed model on all 7 for primary interpretation. Proxies are dependent and have registration error.",
+    "independent_unit_and_split": "Seven previously studied B objects at start 0 only, 4-plus on four uniform angles and an additional fixed row at 22.5 degrees. Secondary six-plus with 15 degrees previously screened. No A/C, no held-out claim.",
+    "baselines_and_budget": "Compare before vs after max single-view lower bound. Original 4/6 rows set center and gain. Fixed main radii 550/545, padded by at least 10% from prior 497/494. Secondary 441/197 and 441/317. Compare crude triangle bound, scaled witness by largest pixel contribution and exact prefix on ordered positive coefficients. Repeat with calibrated conventional 4-binary1 and 6-binary2.",
+    "primary_metric_and_minimum_effect": "Need both reference masks admissible for every object on all five rows at 550/545, at least three stricter neural lower bounds after validation than before, and mean lower bound fraction of measured CT errors at least 10% across all seven. Must improve on triangle and never exceed admissible proxy errors.",
+    "stop_condition": "Stop if any main requirement fails, or if any exact conditional bound is invalid. No selective changes to reconstruction or model. No guarantee for the real part from these data.",
+    "negative_control": "Test admissible proxy images as predictions for zero lower bound and exhaustive tiny binary instances against integer contrasts. Compare both proxy errors even if one is outside the error model.",
+    "cost_ceiling_and_time_limit": "No CU. Existing archives and predictions. CPU 5 minutes, 1 GB working target.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B probe/falsify.py --check"
+  }
+}
