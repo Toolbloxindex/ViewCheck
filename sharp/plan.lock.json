@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T04:04:19+00:00",
+  "sha256": "80e88ff610a792f7704abfd908e0506e063d88da8266e24b9353fe58929a9038",
+  "snapshot": {
+    "run": "ct-sharp",
+    "created_utc": "2026-12-21T04:04:19+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Does the apparent six-view overlap gain survive a finer classical reconstruction grid with native detector samples and a stronger discrete-image optimizer?",
+    "user_and_decision": "Before committing the physical confirmation set, try to invalidate the central neural-improvement hypothesis by giving classical methods access to the full sensor resolution and stronger priors.",
+    "closest_work_and_urls": "https://doi.org/10.3934/ammc.2023007 model-based Helsinki reconstruction, discrete reconstruction https://homepages.cwi.nl/~kbatenbu/papers/basij_tip_2011.pdf, TV and continuation as in ct-six. These are engineering comparisons rather than a new discrete optimization theorem.",
+    "novel_difference": "Compare 128, 256 and native 512 image grids. Include optional high resolution initialization with the existing network and include the same continuation without it. Preserve all attempts and use one global policy, never select by true answer per disc.",
+    "data_version_access_and_rights": "Same seven B development objects of Meaney et al. HTC 2022 Zenodo 8041800 v1.4.0, CC BY 4.0. No new acquisition, no A/C access. Existing preregistered primary local seed 783201 only for selecting learned alternatives.",
+    "ground_truth_and_limitations": "The same 128x128 internal-hole binary targets and independent-contrast photos where applicable. Native thresholded CT is the primary computational comparison. The resolution check does not establish a geometric measurement claim.",
+    "independent_unit_and_split": "Seven B objects, origins 0,45,90,135, paired by object. All repeated development. No held-body access. Keep the CPU/GPU experiment separate from the cloud pilot.",
+    "baselines_and_budget": "The original calibrated and raw references, the primary six-view local seed. Increase discretization to 256 and 512 including all 560 detector bins at native resolution. Isotropic TV and two-stage continuation, at least three penalties on the intermediate grid and two on the highest grid. Compare cold starts, warm starts from a coarser optimization and neural starts. Include discrete rethresholding outside boundaries as a further control at 128. Non-neural results may inform other classical solutions in this development-only effort.",
+    "primary_metric_and_minimum_effect": "Use mean of object-mean Dice. Compare the original network with the strongest fixed classical rule. A raw gain below 1.5 points or fewer than five wins stops the original margin claim under this stress test. To consider confirmation of a refined method require a point gain of 1.5 or better vs the strongest classical policy, 5/7 wins or more and worst relative change at least -2 points. Optical mean must be positive including all common +/-2 pixel translations. Evidence from this screen cannot itself grant a GO.",
+    "stop_condition": "If the new comparator wins, report it directly. No learned improvement claim unless a frozen alternative subsequently clears the stated bar. Do not select the second seed in response. Instrument, split, or signal failures imply inconclusive.",
+    "negative_control": "Downsample the native calibrated rows and require agreement with the locked 128 inputs. Numerical transpose and count-preserving resize checks, no unobserved angle dependency. A fine reference with blurred or swapped data is not a fair competitor. Report optical disagreement and the effect of only two more views.",
+    "cost_ceiling_and_time_limit": "Up to 1500 additional local GPU seconds on one RTX 3070 with existing 74 C and memory guards. Stop before protected timing and resume after 04:32 UTC. No Colab, no purchases or data acquisition. Finish by 06:00 UTC.",
+    "command": "cd ../ViewCheck && python -B acquire.py train held && python -B refined.py --check"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "adjoint": {
+    "128": {
+      "mean_drift": 0.0,
+      "positive_operator_bound": 1.1351425647735596,
+      "relative_adjoint_error": 3.4214688780032905e-08
+    },
+    "256": {
+      "mean_drift": 1.0094147739891923e-10,
+      "positive_operator_bound": 1.1353373527526855,
+      "relative_adjoint_error": 2.851004631675439e-08
+    },
+    "512": {
+      "mean_drift": 2.7914115463545386e-11,
+      "positive_operator_bound": 1.1356319189071655,
+      "relative_adjoint_error": 2.5993743839224788e-08
+    }
+  },
+  "protocol": "b74e6ce9337ebb6179476e0535496c4993d80cef7daee3829403e080113408d6",
+  "sha256": "dc1d793ca79619ebd835e0009599345699ea6c1403c98f96aedcce9deef730e3",
+  "utc": "2026-12-21T04:24:32.633+00:00"
+}
