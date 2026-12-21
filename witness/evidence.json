@@ -1,0 +1,21 @@
+{
+  "arrays": {
+    "conventional_bits": "b48e0a4090e24db1c94156354c70f355249257844f95455411bb9725a0a50bd9",
+    "conventional_rows": "9730265a2e8880a97e86e3ca31dcd1449e3c2a164a0e1093bdaa53cd4d4e3980",
+    "conventional_weights": "c1d628066e2faf24ea47dfaa82ef71ee2aa63cc0a104559e9fb46e15a1fccc1a",
+    "m": "4eac9c99fb2cf4febc8f9aada706a0c3ea00b95d0831baabf1a7c397a711aadb",
+    "neural_bits": "42e57fbcad0c0e765430f8e3f6101ab9aa994ebd21a7a968fafb6f2ab681043d",
+    "neural_rows": "1a65db923f8767c49730e8d4e2c33e3bf5d734e2d0913428455f764e6e9ca702",
+    "neural_weights": "5c80a7fe694191fd98969caa7c959d1ccd6a8d11c552fb60ccb9f4a0183635f4",
+    "y": "e4f8ee4afd61d9ef2f7caa6550b155d32049bc2305f8822421177c6effa0605a"
+  },
+  "manifest": "47b923cf6c7963d69d105de59822a4231d28366c4c87e328e3ec5b09249713f9",
+  "parents": {
+    "five": "575f6cf97bfd86406548e6c8e471db383924749458ed25bdd1ee691c56aa24d7",
+    "four": "be5f94cbfc022190afdde021f256f049f39d75cf57b35d983c17f8ff59224eaf"
+  },
+  "plan": "d5203de17137158f46ebfd8725ad5ef93083470dcfcb95cd934713e29efd444f",
+  "seconds": 30.219,
+  "sha256": "42843d4f52a2fe50db3f5190bd0e860ed48257ee414b1a8658bb797684f55366",
+  "utc": "2026-12-21T08:31:52.341+00:00"
+}
