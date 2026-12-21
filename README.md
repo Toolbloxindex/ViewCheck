@@ -1,36 +1,35 @@
 # ViewCheck
 
-What can four additional X-rays recover after a scanner acquired a short arc?
+**How much of a CT reconstruction can a single unused X-ray angle disprove?**
 
-The experiment uses genuine fan-beam measurements of drilled plastic discs. A compact network learns to locate internal holes from synthetic examples. At prediction time it sees selected detector rows and the response of a separate solid calibration disc. Reconstruction targets, photographs and the rest of the scan are withheld from the model.
+A neural network predicts the holes in a plastic disc from four measured directions. A fifth direction tests that prediction without seeing the answer. If the proposed image leaves too much detector signal unexplained, we can count a minimum number of pixels that would have to change under an explicit error model.
 
-## Teaching pilot
+[Download the interactive viewer](https://raw.githubusercontent.com/Toolbloxindex/ViewCheck/main/ViewCheck.html) · [Read the five-page study](note/ViewCheck.pdf) · [Verify the result](REPRODUCE.md)
 
-| How the 35 views are spent | Internal hole Dice |
-| --- | ---: |
-| 31 consecutive degrees then 4 adjacent positions, learned | 87.67% |
-| Same start then 60°, 90°, 120°, 150° from the first source, learned | **92.84%** |
-| Same dispersed measurements, 32 SIRT steps | 83.06% |
-| Same learned model, dispersed measurements reversed at inference | 80.00% |
-| All 35 views freely distributed across a half turn, filtered backprojection | **98.11%** |
+Save `ViewCheck.html` and open it locally in a modern browser. All 14 discs, both reconstructions, four starts and two references are built in. There are no external scripts or network requests. Start at **04A, 0°**. The first four directions force zero changes. With the extra direction, at least **7,074** pixels have to change under the model. The CT reference differs at 24,428 pixels. Adjust the error tolerance to see which counts survive. Then try **01A** and **05A, 90°** to see why the trial failed.
 
-The initial arc runs from 0 to 30° in 1° steps. We score each teaching object at four starts, then average the four objects equally. The reference is a thresholded reconstruction of the complete scan. This development test passed its predeclared gate. One object favored SIRT over the network. The last row is a stronger acquisition when the operator can start from scratch. The potential application here is a **supplement to data already taken**, provided the other positions are accessible.
+## The verdict
 
-This pilot is retrospective. The input archive has already undergone detector corrections. Counts are physical source positions used for inference. They do not measure exposure, movement time or money saved. The reference may be wrong. This work has no demonstrated safety, medical or inspection use.
+**Stop for use as a reliability check.** The extra view exposed more errors, but the fixed error model and the optical check failed a required test. These are retrospective measurements of drilled discs. Nothing here establishes a safety guarantee or supports a clinical decision.
 
-## Reproduce the first result
+| Equal-weight result on 14 unseen parts | Neural | Conventional |
+| --- | ---: | ---: |
+| Lower bound as a share of CT disagreements, four views | 3.22% | 3.13% |
+| Same four-view image, checked against a fifth view | **11.31%** | **14.09%** |
+| Four-view hole Dice against the CT proxy | 82.81% | 80.23% |
+| Hole Dice after reconstructing with all five | 88.18% | 86.16% |
 
-Use Python 3.12 with NumPy, SciPy, Requests, psutil and PyTorch. The recorded versions are in [environment.md](environment.md). In a clean environment with those dependencies, run
+The neural share increased by 8.09 percentage points, with a paired 95% resampling interval of 3.63 to 13.40 points. Ten parts improved. A simpler coefficient bound reached 10.92%. The four starts on each part are correlated. The uncertainty calculation resamples parts and repeats the analysis by difficulty level.
 
-```sh
-python -B acquire.py train
-python -B geometry_check.py
-python -B train.py --check --cpu
-```
+* The CT-derived mask met the detector constraints in 56 of 56 cases. The photographic mask met them in 53 of 56. The optical extraction missed every hole on 01A. The 05A photograph also exceeded the limits in one orientation.
+* An [exploratory rerun](witness/sensitivity.json) changed the optical threshold and relaxed the constraints. All reference masks then passed, but the mean fractions fell to 8.11% for CT and 7.96% for photographs, below the original requirements of 10% and 8%.
+* Both references can be wrong and share registration. The theorem is conditional on the measurement model. It gives a count without locating the errors. A zero lower bound provides no assurance.
 
-The check verifies the source lock and the saved weights, repeats the entire teaching evaluation and compares every per-object score within 0.001. The recorded CPU and GPU paths agree to five displayed decimal places on this system. Weights are a NumPy archive loaded without pickle. For a new training run, use a fresh directory, copy the six root Python files and only `pilot/plan.lock.json`, then run the first two commands above and `python -B train.py` on a supported NVIDIA GPU. GPU arithmetic may differ across systems.
+## How to inspect it
 
-The [protocol](pilot/protocol.json) and [initialization note](pilot/STARTUP.md) preserve the pilot history. [Allocation](ALLOCATION.md) fixes the development and confirmation groups in the separate challenge archive. These are our acquisition experiments, separate from the official HTC contest and scoring.
+1. Read the [allocation](ALLOCATION.md) and [locked protocol](witness/PROTOCOL.md). Seven B discs were used in development. All A and C discs were reserved. Predicted masks and signed detector contrasts were committed before opening their reference images.
+2. Follow the [integer argument](probe/README.md) or run `python -B witness/verify.py` with NumPy. It checks all 560 individual bounds from stored measurements and predictions without loading labels. The viewer has a separate [JavaScript implementation](presentation/proof.js).
+3. Inspect the [scores](witness/scores.json), [sensitivity code](witness/sensitivity.py) and [complete replay](REPRODUCE.md). The earlier [teaching pilot](DEVELOPMENT.md), [two training seeds](six/DEVICE.md), [stronger classical baseline](sharp/README.md) and [regional bounds](bounds/README.md) document how the question changed.
 
 ## Credit and scope
 

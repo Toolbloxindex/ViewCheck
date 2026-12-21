@@ -7,3 +7,6 @@ __pycache__/
 *.zip
 PAUSE
 *.partial
+/cloud/
+/six/replica/FALLBACK.md
+/six/replica/usage-*.jsonl

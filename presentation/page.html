@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>ViewCheck · The fifth projection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#132c36;font:16px/1.53 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}a{color:#026d69;text-underline-offset:3px}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid #b8c6c8;border-radius:7px;background:#fff;padding:.51rem .8rem;font-weight:600}button:hover,select:hover{border-color:#00897b;background:#effcf8}button[aria-pressed=true]{background:#123949;color:white;border-color:#123949}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #df821c;outline-offset:3px}button:disabled{opacity:.5;cursor:progress}input{accent-color:#008478;width:100%}button,select,summary{touch-action:manipulation}p{margin:.65rem 0}h1,h2,h3{line-height:1.13;margin:0;font-weight:670}h1{font-size:clamp(2rem,4.1vw,3.8rem);letter-spacing:-.05em;max-width:880px}h2{font-size:clamp(1.42rem,2.4vw,2rem);letter-spacing:-.038em}h3{font-size:1.06rem;margin:.5rem 0}small,.small{font-size:.84rem;line-height:1.5}strong{font-weight:680}.muted{color:#536973}.mono,.tag,output,.tick{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace}.tag,.tick{text-transform:uppercase;letter-spacing:.115em;font-weight:650;font-size:.73rem}
+#shell{max-width:1284px;margin:auto;padding:0 clamp(14px,3.5vw,50px)}nav,.spread,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.spread{justify-content:space-between}nav{padding:21px 0 17px;border-bottom:1px solid #c9d5d4}nav a{font-size:.86rem;text-decoration:none;font-weight:650}.wordmark{display:flex;gap:11px;align-items:center;font-size:1.25rem;font-weight:740;letter-spacing:-.04em}.hero{padding:32px 0 23px}.hero p{max-width:890px;font-size:clamp(1rem,1.42vw,1.15rem);color:#445c65;margin-top:12px}.flag{color:#7a311f;background:#ffe5d3;border:1px solid #efc6a9;padding:5px 10px;border-radius:5px;font-size:.8rem;font-weight:700}.toolbar{background:white;border:1px solid #d5deda;border-radius:11px;padding:13px 15px;display:grid;grid-template-columns:1fr .95fr 1.65fr 1.35fr;gap:16px;margin-bottom:12px}.toolbar label{display:grid;gap:5px;color:#425b66}.toolbar select{width:100%;font-size:.94rem;color:#153342}
+.stage{display:grid;grid-template-columns:1fr 1.04fr;background:white;border-radius:16px;border:1px solid #d5deda;overflow:hidden}.tabletop{padding:19px clamp(14px,2vw,26px);color:#eaf6ff;background:#0e2634;min-width:0}.tabletop .tag{color:#9bc5ce}.tabletop button{background:#173848;color:#bcd3de;border-color:#44606e;font-size:.82rem;padding:.38rem .78rem}.tabletop button:hover{border-color:#8ad7d5}.tabletop button[aria-pressed=true]{background:#dff8ef;border-color:#dff8ef;color:#143d46}.tabletop .row{gap:7px}.target{aspect-ratio:1;max-width:448px;margin:6px auto;position:relative;background:radial-gradient(closest-side,#285064,transparent)}#field{width:100%;height:auto;display:block}.legend{min-height:26px;font-size:.8rem;color:#d4e4eb;justify-content:center}.legend i{border-radius:1px;display:inline-block;width:10px;height:10px;margin:0 6px 0 7px}.tabletop p{color:#c3d6de;font-size:.87rem;min-height:2.9em}.right{padding:23px clamp(16px,2.3vw,31px);min-width:0}.stat{font-size:clamp(3.2rem,5vw,4.3rem);margin:7px 0;color:#006e66;font-weight:670;letter-spacing:-.06em;line-height:1}.right .tag{color:#57727a}.status{border:1px solid #cde2d9;background:#ebf9f2;color:#10584a;font-size:.83rem;border-radius:7px;padding:8px 11px}.bad{border-color:#edc4a4;background:#fff0df;color:#813a18}.pair{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #dae2df;border-bottom:1px solid #dae2df;margin:16px 0}.pair>div{padding:11px 6px 11px 0}.pair>div+div{padding-left:17px;border-left:1px solid #dae2df}.pair b{display:block;font-size:1.39rem;letter-spacing:-.03em}.pair span{font-size:.8rem;color:#536973}.rail{margin-top:11px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.rail button{padding:8px 2px;font-size:.8rem}.rail button:last-child{border-style:dashed;border-color:#14837a}.rail button span{display:block;font-weight:480;font-size:.76rem}.rail button[aria-pressed=true]{background:#076c68}.trace{margin-top:8px}.trace svg{display:block;width:100%;height:auto;max-height:141px}.trace .row{gap:19px}.swatch{display:inline-block;width:21px;vertical-align:middle;border-top:3px solid #007b73}.swatch.pred{border-color:#b54c16;border-top-style:dashed}.right .small{font-size:.81rem}#proofBtn{font-size:.86rem;width:100%;background:#116863;color:white;border-color:#116863;letter-spacing:.005em}#proofBtn:hover{background:#07564f}#proofMsg{min-height:1.45em;margin:.35rem 0 0}.slide{font-size:.84rem;border-top:1px solid #d6e0de;margin-top:9px;padding-top:10px}.slide output{color:#006e66;font-weight:700}
+.summary{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;padding:32px 0;border-bottom:1px solid #cbd6d3}.note{border-left:3px solid #cc632f;padding:4px 0 4px 19px}.note button{font-size:.82rem}.note p,.summary p{font-size:.94rem;color:#3d5660}.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 2px;gap:5px}.metrics b{font-size:clamp(1.35rem,2.5vw,2.12rem);letter-spacing:-.045em;line-height:1.3;display:block}.metrics span{font-size:.79rem;display:block;color:#52666e}
+section.results{padding:32px 0}table{width:100%;border-collapse:collapse;min-width:720px;text-align:right;font-size:.875rem}th,td{border-bottom:1px solid #d5dddc;padding:8px}th{font-size:.79rem;color:#445b64}td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}td button{font-size:.85rem;padding:4px 12px;border-color:#c3d0ce}tr.active{background:#d9f0e9}tbody tr:hover{background:#e2eee9}.scroll{overflow-x:auto;border:1px solid #d6dfdb;background:white;border-radius:10px;margin-top:15px}.bar{position:relative;text-align:left;width:22%}.bar span{display:block;position:relative;min-width:40px;padding-left:6px;font-weight:600}.bar i{position:absolute;background:#acdcd2;top:21%;bottom:21%;left:0;border-left:2px solid #117465}td.alert{color:#903623;font-weight:650}summary{cursor:pointer;font-weight:650}details{margin:13px 0;padding:16px 18px;background:#fff;border:1px solid #d5deda;border-radius:10px}details p{max-width:78ch;font-size:.93rem}details code{white-space:normal;overflow-wrap:anywhere}footer{border-top:1px solid #ccd7d3;padding:22px 0 41px;margin-top:32px;color:#425862;font-size:.82rem}footer p{max-width:98ch}
+@media(max-width:900px){.stage,.summary{grid-template-columns:1fr}.toolbar{grid-template-columns:1fr 1fr}.tabletop p{min-height:0}.hero{padding:22px 0 14px}.right{padding:22px}.target{max-width:390px}.tabletop .spread{justify-content:center}.metric{font-size:2rem}}
+@media(max-width:540px){#shell{padding:0 11px}.right,.tabletop{padding:16px 13px}.toolbar{gap:12px 8px;padding:12px}.toolbar select{font-size:.81rem;padding:.5rem .3rem}.toolbar label{min-width:0}.toolbar .tag{font-size:.66rem}.tabletop button{padding:.37rem .49rem}.metric b{font-size:1.45rem}.rail button{font-size:.74rem;letter-spacing:-.02em}.rail button span{font-size:.72rem}nav{gap:7px}.hero p{font-size:.94rem}.tag{letter-spacing:.07em}}
+</style></head>
+<body><main id="shell">
+<nav><div class="wordmark"><svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="#173d4a" stroke-width="2"/><path d="M4 13L34 29M9 33L29 6M2 19L38 19" fill="none" stroke="#007b73" stroke-width="2"/><circle cx="20" cy="19" r="4" fill="white" stroke="#173d4a" stroke-width="2"/></svg>ViewCheck</div>
+<div class="row"><a href="#cases">14 parts</a><a href="#how">Proof</a><a href="https://github.com/Toolbloxindex/ViewCheck">Repository ↗</a></div></nav>
+<header class="hero"><h1>What can one more X-ray prove?</h1>
+<p>Four projections give a reconstruction of a drilled disc. Compare it with a fifth measurement that the model never saw. Count how many pixels would have to change to fit the scanner model.</p></header>
+<div class="toolbar">
+<label><span class="tag">Disc</span><select id="part" aria-label="Disc"></select></label>
+<label><span class="tag">Start angle</span><select id="start" aria-label="Start angle"></select></label>
+<label><span class="tag">Reconstruction</span><select id="method"><option value="neural">Neural + SIRT</option><option value="conventional">Binary TV</option></select></label>
+<label><span class="tag">Reference</span><select id="reference"><option value="ct">Full CT mask</option><option value="photo">Optical mask</option></select></label>
+</div>
+<div class="stage">
+<section class="tabletop" aria-label="Image comparison">
+<div class="spread"><span class="tag" id="specimen"></span><div class="row" id="modes">
+<button id="mode0">4 views</button><button id="mode1">Errors</button><button id="mode2">5 views</button><button id="mode3">Reference</button></div></div>
+<div class="target"><canvas id="field" width="640" height="640" role="img" aria-label="Void reconstruction"></canvas></div>
+<div class="legend row" id="legend"></div>
+<p id="caption"></p>
+</section>
+<section class="right" aria-label="Bound and evidence">
+<div class="spread"><span class="tag">Conditional error floor</span><span class="mono small" id="index"></span></div>
+<div class="stat" id="floor" aria-live="polite"></div><strong id="meaning"></strong>
+<p class="muted small" id="fraction"></p>
+<div class="pair"><div><span>From the first four views</span><b id="before"></b></div><div><span>Actual disagreement</span><b id="actual"></b></div></div>
+<p id="valid" class="status"></p>
+<div class="spread"><h3>Proof by angle</h3><span class="small muted">Pixels forced to change</span></div>
+<div class="rail" id="rail"></div>
+<div class="trace">
+<svg id="plot" viewBox="0 0 480 126" role="img" aria-label="Observed and predicted X-ray deficits"></svg>
+<div class="row small muted"><span><i class="swatch"></i> Measured</span><span><i class="swatch pred"></i> Four-view prediction</span><span id="angle"></span></div>
+</div>
+<div class="slide"><label class="spread" for="tolerance"><b>Additional tolerance</b><output for="tolerance" id="tolLabel"></output></label>
+<input id="tolerance" type="range" min="0" max="300" step="25" value="0">
+<div class="spread small muted"><span>Locked limits</span><span>More uncertainty</span></div></div>
+<p class="small muted" id="modelHint"></p>
+<button id="proofBtn">Check all five projections</button>
+<p class="small muted" id="proofMsg" role="status"></p>
+</section>
+</div>
+<section class="summary">
+<div><h2>The reserved test</h2><p>Four starting angles per disc. Each physical part has one vote. The figures below use the original tolerances, a fixed neural model and the full CT mask.</p>
+<div class="metrics"><div><b>3.22%</b><span>Errors bounded before</span></div><div><b>11.31%</b><span>After the extra row</span></div><div><b>10 / 14</b><span>Discs with a gain</span></div></div></div>
+<div class="note"><span class="flag">Reliability test failed</span><p>The model admitted all 56 full CT masks but only 53 optical masks. The optical extractor missed all four holes on 01A. On 05A an extra projection disagreed with the measured photograph beyond the specified limits.</p><div class="row"><button id="first">See 01A</button><button id="second">See 05A</button><button id="reset">Reset example</button></div></div>
+</section>
+<section class="results" id="cases"><div class="spread"><h2>Every reserved disc</h2><span class="small muted" id="tableMethod"></span></div>
+<p class="muted">Select a disc to inspect it. Each row averages four starts at the locked limits against the CT proxy. The bars show the fraction of disagreements covered by the final lower bound.</p>
+<div class="scroll"><table><thead><tr><th>Disc</th><th>4-view Dice</th><th>5-view Dice</th><th>Before</th><th>After</th><th class="bar">Scale 0–40%</th><th>Optical check</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="small muted">Dice measures overlap between the proposed hole mask and the proxy. A larger error floor can indicate a worse input image. The five-view reconstruction is a separate calculation.</p>
+</section>
+<section id="how">
+<h2>How to read this experiment</h2>
+<details open><summary>What does the number prove?</summary>
+<p>Suppose the real holes form a binary mask on a 512 × 512 grid and obey both error limits for every projection. Each possible pixel correction can account for only a certain amount of the observed discrepancy. Even if we choose the most effective corrections first, we need at least the reported number of changes.</p>
+<p>The count concerns the four-view image. It cannot say which pixels are wrong. The colored error map compares a reference mask with the prediction after the fact. Zero means the test is inconclusive.</p></details>
+<details><summary>Check the calculation locally</summary>
+<p>This page includes the calibrated readings, binary forecasts and a signed contrast for each useful view. The checker rebuilds detector weights from fan geometry, bounds measurement error using integer square roots and adds the largest pixel contributions first. It verifies all five stored results when a case loads. Choose an angle to inspect its observed and predicted deficits in pixel-area units. The dashed button marks the extra 22.5° view. Angles are relative to the selected start.</p>
+<p>The locked limits are 550 for total residual norm and 545 after allowing a material-dependent drift of up to 10%. Increasing tolerance reuses the saved contrasts. This gives a valid, potentially weaker lower bound under the enlarged model. The number for the whole case is the largest individual bound. Adding separate counts could count a pixel twice.</p>
+<p>From a checkout, run <code>python -B witness/verify.py</code> for an independent calculation using only NumPy. The complete check also tests the other saved contrasts. Scores SHA-256 <code id="digest"></code></p></details>
+<details><summary>Why the scanner assumption matters</summary>
+<p>The reference images come from a full CT reconstruction and a registered photograph. Both are imperfect. Mask extraction, discretization, registration and scanner calibration can invalidate the physical interpretation. In a separate diagnostic, changing the optical extractor and loosening the two limits admitted all masks. The fraction of CT errors then fell to 8.11%, below the 10% target. The original decision stands.</p>
+<p>These are preprocessed measurements of plastic specimens. This tool cannot certify a manufactured part, set exposure levels or support a clinical decision.</p></details>
+</section>
+<footer><strong>ViewCheck · Offline research exhibit</strong>
+<p>Derived from the <a href="https://doi.org/10.5281/zenodo.8041800">Helsinki Tomography Challenge 2022 data</a> by Alexander Meaney, Fernando Silva de Moura, Markus Juvonen and Samuli Siltanen, v1.4.0, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Changes include angle selection, calibration, resampling, mask extraction, signed projection tests and rendering. No endorsement is implied.</p>
+<p>The calculations run locally. External links open the cited material only when selected.</p></footer>
+</main><noscript>Enable JavaScript to compare masks and check the integer bounds.</noscript>
+<script id="data" type="application/json">%%DATA%%</script>
+<script id="proof">%%CHECKER%%</script><script id="ui">%%SCRIPT%%</script>
+</body></html>
