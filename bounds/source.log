@@ -1,0 +1,36 @@
+B01 r=0 eps=197 area=3600 lower=424.3354 single_empty=6/6 CT=1 photo=0
+B01 r=0 eps=317 area=3600 lower=0.0000 single_empty=6/6 CT=1 photo=1
+B01 r=8 eps=197 area=5634 lower=1018.6359 single_empty=6/6 CT=1 photo=0
+B01 r=8 eps=317 area=5634 lower=480.1134 single_empty=6/6 CT=1 photo=1
+B02 classic eps=197 miss_lower=3524.5577
+B02 classic eps=317 miss_lower=2142.8818
+B02 calibrated eps=197 miss_lower=84.0717
+B02 calibrated eps=317 miss_lower=0.0000
+B02 network eps=197 miss_lower=0.0000
+B02 network eps=317 miss_lower=0.0000
+B02 r=0 eps=197 area=3088 lower=784.7539 single_empty=6/6 CT=1 photo=1
+B02 r=0 eps=317 area=3088 lower=242.8813 single_empty=6/6 CT=1 photo=1
+B02 r=8 eps=197 area=5090 lower=1527.3609 single_empty=6/6 CT=1 photo=1
+B02 r=8 eps=317 area=5090 lower=905.2587 single_empty=6/6 CT=1 photo=1
+B03 r=0 eps=197 area=6912 lower=1534.3507 single_empty=5/6 CT=1 photo=0
+B03 r=0 eps=317 area=6912 lower=900.1653 single_empty=5/6 CT=1 photo=1
+B03 r=8 eps=197 area=9752 lower=2742.1491 single_empty=5/6 CT=1 photo=0
+B03 r=8 eps=317 area=9752 lower=2048.5376 single_empty=5/6 CT=1 photo=1
+B04 r=0 eps=197 area=14816 lower=4849.3476 single_empty=0/6 CT=1 photo=0
+B04 r=0 eps=317 area=14816 lower=3877.1733 single_empty=1/6 CT=1 photo=1
+B04 r=8 eps=197 area=21859 lower=8314.1250 single_empty=0/6 CT=1 photo=0
+B04 r=8 eps=317 area=21859 lower=7240.1214 single_empty=0/6 CT=1 photo=1
+B05 r=0 eps=197 area=2960 lower=246.6721 single_empty=6/6 CT=1 photo=0
+B05 r=0 eps=317 area=2960 lower=0.0000 single_empty=6/6 CT=1 photo=1
+B05 r=8 eps=197 area=5150 lower=863.8445 single_empty=6/6 CT=1 photo=0
+B05 r=8 eps=317 area=5150 lower=320.2391 single_empty=6/6 CT=1 photo=1
+B06 r=0 eps=197 area=20848 lower=5864.0349 single_empty=3/6 CT=1 photo=0
+B06 r=0 eps=317 area=20848 lower=4698.9618 single_empty=3/6 CT=1 photo=1
+B06 r=8 eps=197 area=33929 lower=11051.3614 single_empty=2/6 CT=1 photo=0
+B06 r=8 eps=317 area=33929 lower=9727.3281 single_empty=3/6 CT=1 photo=1
+B07 r=0 eps=197 area=12816 lower=3274.9500 single_empty=3/6 CT=1 photo=0
+B07 r=0 eps=317 area=12816 lower=2398.7200 single_empty=4/6 CT=1 photo=0
+B07 r=8 eps=197 area=20311 lower=6216.3143 single_empty=3/6 CT=1 photo=0
+B07 r=8 eps=317 area=20311 lower=5207.9687 single_empty=3/6 CT=1 photo=0
+PASS 28 lower bounds and saved individual-view witnesses
+PASS source measurements, CT and optical comparisons

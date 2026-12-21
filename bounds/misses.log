@@ -1,0 +1,9 @@
+classic 6-binary2 f13a73dbbe9c20c5fab30ad08a91bb2e8a7b9112a30993c97a114401a3baf3ba
+calibrated 6-binary2 6ebf176141847a9a49c621edb0de78e24b6f18efaad77685ebf95a00245cd87b
+network 6-plus b97f276ecdafcfab411b3ab74efb0a91966ea5236bea9192532aca25d852bc55
+classic 197 miss floor 3524.5576798671855 true [5463, 5393]
+classic 317 miss floor 2142.8818048611283 true [5463, 5393]
+calibrated 197 miss floor 84.07172123864294 true [1761, 1749]
+calibrated 317 miss floor 0.0 true [1761, 1749]
+network 197 miss floor 0.0 true [903, 923]
+network 317 miss floor 0.0 true [903, 923]
